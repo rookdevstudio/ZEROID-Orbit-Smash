@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="icon" href="Media/orbit.svg"><title>ZEROID • Orbit Smash V1</title><link rel="stylesheet" href="Orbit.css"></head>
+<body class="lobby">
+<canvas id="scene" aria-label="Orbit Smash. Hold to dive. Release over dark plates."></canvas>
+<div id="stage">
+<div id="wallet"><i class="coin"></i><strong id="cash">0</strong></div>
+<nav><button id="host" title="Host desk (H)" aria-label="Host desk"><span id="led"></span><svg viewBox="0 0 24 24"><path d="M5 4v16M12 4v16M19 4v16" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/><circle cx="5" cy="9" r="3"/><circle cx="12" cy="16" r="3"/><circle cx="19" cy="7" r="3"/></svg></button><button id="sound" aria-label="Sound"></button><button id="pause" aria-label="Pause"></button></nav>
+<section id="home">
+<div class="logo"><div class="brand">ZEROID</div><div class="orbit">ORBIT</div><div class="smash">SMASH</div></div>
+<div id="bottom">
+<div id="record">BEST SCORE &nbsp; 0</div>
+<div class="modes"><button id="auto" class="go mint"><span><svg viewBox="0 0 24 24"><path d="M3 3l11 9-11 9zM13 3l10 9-10 9z"/></svg>Auto play</span><small id="alv"></small></button>
+<button id="manual" class="go blue"><span><svg viewBox="0 0 24 24"><path d="M5 2l17 10L5 22z"/></svg>Manual</span><small id="mlv"></small></button></div>
+<div id="menu">
+<button data-page="Skins"><canvas width="136" height="108"></canvas>Skins</button>
+<button data-page="Tasks"><canvas width="136" height="108"></canvas>Tasks<b id="dot" hidden></b></button>
+<button data-page="Events"><canvas width="136" height="108"></canvas>Events</button>
+<button data-page="Stats"><canvas width="136" height="108"></canvas>Stats</button>
+</div></div>
+</section>
+<div id="controls"><button id="back" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M1 11L12 1 23 11h-3v10h-6v-7h-4v7H4V11z"/></svg></button><button id="mode"></button><button id="speed">1×</button></div>
+<button id="restore" aria-label="Show controls">Show</button></div>
+<div id="shade" hidden><section id="sheet"><div id="titleBar"><h1 id="title"></h1><button id="exit" aria-label="Close">×</button></div><div id="content"></div></section></div>
+<button id="enableAudio" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h5l6-5v16l-6-5H2Z" fill="currentColor"/><path d="M16 8q4 4 0 8M19 5q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg>Enable sound</button>
+<div id="message" hidden></div>
+<aside id="panel" hidden>
+<button id="close" aria-label="Close">×</button><h2>Host desk</h2>
+<div id="status">Waiting for Streamer.bot</div>
+<small id="bgStatus" style="display:block;color:#71f5dc">Background play on</small><small>127.0.0.1:8080 · YouTube / Twitch / Kick</small>
+<label>Accept live commands<input type="checkbox" id="listen" checked></label>
+<label>Viewer badge above ball<input type="checkbox" id="names" checked></label>
+<label>Show profile photos<input type="checkbox" id="photos" checked></label>
+<small>Uses the chat profile photo when available, or the first letter of the name.</small>
+<h3>Test a power · keys 1–9</h3>
+<div id="tests"></div>
+<small>!fire lowers the streak goal. !boom clears hazards on four plates. !mega gives double points. Flames require a streak.</small>
+<h3>Final wave vote</h3>
+<small>One vote per viewer. !sun gives 8 gold plates or !moon doubles points for the first 30 plates of the next tower. Ties give neither.</small>
+<div id="meter" aria-live="polite">Ready for chat</div>
+<h3>Audio</h3><label>Master sound<button id="master">On</button></label>
+<label>Game sound<input id="fxVol" type="range" min="0" max="100" value="68"><output id="fxOut">68%</output></label>
+<label>Music <button id="musicBtn">ON</button><input id="musVol" type="range" min="0" max="100" value="26"><output id="musOut">26%</output></label>
+<div id="mixStatus"></div><button id="testSound">Test impact sound</button>
+<small>Music comes from your project ZIP. Check broadcast rights before using it live.</small>
+<h3>Game</h3><label>Stream view on launch<input id="streamStart" type="checkbox" checked></label><label>Auto Play on launch<input id="autostart" type="checkbox"></label><label>Background<select id="world"><option value="-1">Follow level</option><option value="0">Sunset Bay</option><option value="1">Neon City</option><option value="2">Polar Peak</option><option value="3">Deep Space</option><option value="4">Candy Sky</option></select></label>
+<h3>Ball & impact</h3><label>Ink on bounce<input id="ink" type="checkbox" checked></label>
+<label>Ball trail<select id="trailColor"><option value="0">Skin sync</option><option value="1">Solar</option><option value="2">Glacier</option><option value="3">Plasma</option><option value="4">Nebula</option><option value="5">Prism</option></select></label>
+<label>Effects<select id="visuals"><option value="2">Full</option><option value="1">Balanced</option><option value="0">Light</option></select></label>
+<label>Screen shake<input type="checkbox" id="shake" checked></label>
+<label>Show command tips<input type="checkbox" id="tips" checked></label>
+<label>Change platform <button id="shapeBtn">Circle</button></label>
+<button id="previewGoal">Preview finish · F</button>
+<button id="clean">Stream view · C</button>
+<p><small>C restores controls · H opens this panel · P pauses · S toggles sound · M toggles music. Tap the top right in stream view to exit.</small></p>
+<small id="credit">ZEROID · Created by rookdevstudio</small>
+</aside>
+
+<script src="Play.js"></script></body></html>

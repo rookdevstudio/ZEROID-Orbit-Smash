@@ -1,0 +1,110 @@
+﻿ZEROID / ORBIT SMASH V1
+Created by rookdevstudio
+
+Open OrbitSmash.exe or OrbitSmash.html. Keep Media and the game files together.
+Read README.md for full setup. Open TAMIL.md for the Tamil guide.
+
+BACKGROUND PLAY
+வேறு tab அல்லது app பயன்படுத்தும்போதும் Auto Play தொடரும். H அழுத்தி Host desk-ல் background நேரம், உடைந்த plates, செயல்பட்ட powers பார்க்கலாம். P கொடுத்தால் pause ஆகும். Manual-ல் focus மாறினால் dive தானாக விடப்படும்.
+Open OrbitSmash.exe and keep the window open. Auto Play, chat, audio and level changes continue while you work in another window. H shows seconds played, plates smashed and powers triggered during the most recent time away. Use P to pause. Manual releases your dive on focus loss. Enable sound once if prompted.
+For OBS Window Capture, cover the game with other windows instead of minimizing it. Windows may stop sending minimized frames to OBS even while gameplay advances. Closing the game, suspending a tab or putting the PC to sleep interrupts play. There is no offline farming.
+
+RACE FINISH + LIVE VIEWER BADGES
+கடைசி plate உடைந்ததும் ball ribbon-ஐத் தாண்டி checkered மேடையில் குதிக்கும். அடுத்து medal வரும். Auto Play அல்லது Manual-ல் விளையாடும்போது F அழுத்தி finish animation பார்க்கலாம். Preview-ல் points மாறாது.
+Chat power தொடங்கும்போது viewer பெயர், படம், command ஆகியவை ball மேலே தெரியும். படம் கிடைக்கவில்லை என்றால் பெயரின் முதல் எழுத்து வரும். H அழுத்தி பெயரையும் படத்தையும் கட்டுப்படுத்தலாம். 1 முதல் 9 வரை அழுத்தினால் HOST பெயரும் game icon-ம் வரும்.
+
+During normal play press F to preview the landing or use H > Preview finish. F or Esc ends the preview early. The real landing leads into the reward medal and next tower.
+A viewer badge follows the ball when a queued power activates. The newest power takes priority. The badge is a brief credit, not a power timer. Final-wave votes can appear between powers.
+H > Viewer badge above ball hides the whole badge when switched off. Turn off Show profile photos to use initials instead. With both on, the game can load profile images directly from supported platform hosts using Streamer.bot metadata. If a photo is missing or unavailable, the initial stays visible. The in-memory portrait cache holds up to 32 entries. Keys 1 to 9 test powers locally using the HOST badge and game icon.
+
+STREAK RUSH
+Ball தொடர்ந்து plates உடைத்தால் மட்டும் Fire Rush வரும். Bounce அல்லது தவறான hit வந்தால் streak reset ஆகும்.
+Level 1–8 க்கு 7 hits, 9–16 க்கு 8 hits, 17–24 க்கு 9 hits, Level 25 முதல் 10 hits தேவை. Fire Rush வந்ததும் 15 plates வரை dark plate, lock, Gold Core அனைத்தும் உடையும். Manual-ல் தொடர்ந்து அழுத்திப் பிடிக்கவும்.
+ஒரே level-ல் 3 Rush வந்தால் 30 bonus coins. கடைசி wave-ல் அடுத்த level-க்கான bonus தேர்வு செய்ய chat-ல் !sun அல்லது !moon போடலாம். ஒருவருக்கு ஒரு vote.
+!fire கொடுத்தால் 12 விநாடிகளுக்கு streak இலக்கு 2 hits வரை குறையும். Streak முடித்தால்தான் fire வரும்.
+
+Main towers now have four waves, 168–368 plates. Spin speed, direction changes and dark sectors increase with difficulty. Reinforced locks appear from level 6. Each one pays 5 bonus coins. The final Gold Core every fifth tower pays 35. Three Fire Rushes in a tower pay 30 extra coins once.
+A bounce, damage or an unbroken armored plate resets the streak. During a Rush, a single dive can smash even a lock or a Gold Core. In Manual keep holding. Releasing and bouncing cancels Rush. The meter shows consecutive hits or remaining protected hits. A Rush stops at the end of a tower. Events retain their separate goals.
+Chat vote opens in wave 4. One vote per account per platform per tower. !sun adds eight gold plates early in the next tower. !moon doubles points on the next tower's first 30 plates. Ties and no votes give neither. The perk is awarded on continuous play into the next tower. Double-point effects do not stack.
+Host test keys 1, 4 and 9 no longer grant Fire Rush. !fire helps shorten the next streak, !boom makes four plates safe and !mega enlarges the ball for double points. The active Rush always has a warm flame. Other trails stay available outside Rush.
+
+INK & LIVE
+Open OrbitSmash.exe. Auto Play and Stream view are enabled on the first launch.
+H opens Host desk. C switches between controls and Stream view. P pauses.
+For Manual, press C to show controls, then use the home icon and select Manual.
+Game sound and music start ON, with separate levels of 68% and 26%. If prompted, click Enable sound once. H → Audio → Test impact sound plays the smash effect. Your mixer settings are remembered in this browser profile. S toggles master audio. M toggles the existing music. Keep music off unless cleared for broadcast.
+Disable Stream view on launch for a visible toolbar. Disable Auto Play on launch to start at Home.
+The Ink on bounce switch controls paint and droplets. Paint follows plate rotation and fades. Breaking a plate removes the mark.
+The level medal shows coins earned, peak combo and points for that tower. The next tower starts automatically. Chat powers queue during the celebration.
+CHAT ON means Streamer.bot acknowledged the subscription. It does not confirm that a stream is online. WAIT means disconnected. OFF means chat is disabled.
+In OBS use Window Capture and select ZEROID • Orbit Smash V1. Leave the window open behind other apps for capture. For a vertical stream, crop the centre to 9 by 16 and fit it on a 1080 × 1920 canvas. The game does not start a broadcast.
+
+Game திறந்ததும் Auto Play + Stream view தொடங்கும். C அழுத்தி controls காட்டலாம். H அழுத்தி Ink on bounce, Effects மற்றும் live settings மாற்றலாம். Game sound மற்றும் music இரண்டும் ON. Enable sound வந்தால் ஒரு முறை அழுத்தவும். S மூலம் sound, M மூலம் music மாற்றலாம். H → Audio-வில் volume மாற்றலாம்.
+ஒவ்வொரு level முடிவிலும் medal, combo, coins வரும். அடுத்த level தானாகத் தொடங்கும். அந்த நேரத்தில் வரும் chat power அடுத்த tower-ல் செயல்படும்.
+
+BALL & IMPACT
+Skins → Ball trail அல்லது H → Ball trail மூலம் 6 trail options இலவசமாக மாற்றலாம்.
+Auto Play தொடங்கி 1 அழுத்தினால் Streak boost, 4 அழுத்தினால் Boom, 9 அழுத்தினால் Mega பார்க்கலாம்.
+Game slow ஆனால் H → Effects → Light தேர்வு செய்யவும். Screen shake தனியாக நிறுத்தலாம்.
+பழைய existing save தொடர, முதலில் game மூடி existing folder-ஐ backup எடுக்கவும். V1 folder உள்ளே இருக்கும் files-ஐ பழைய folder-க்குள் copy செய்து அதே browser profile-ல் திறக்கவும். புதிய path-ல் திறந்தால் புதிதாக ஆரம்பிக்கலாம்.
+
+In this update
+• Breaks use the plate outline, spinning pieces, surface colours and a shock wave at the contact point.
+• Each Gold Core impact exposes more cracks. A dark hit has a red pulse. Rush ignites a flame around the ball.
+• Pick Skin sync, Solar, Glacier, Plasma, Nebula or Prism via Skins → Ball trail or H → Ball trail.
+• Try 1, 4 and 9 in Auto Play. Use H → Effects → Light to reduce particle load. H also controls screen shake.
+• To keep a browser save, close the old game and back up the existing folder before replacing its contents with V1 at the same path. Use the same browser profile. A separate folder can start a fresh save.
+
+தமிழ்
+ZIP முழுவதையும் Extract All செய்து OrbitSmash.exe திறக்கவும். Media, Play.js, Orbit.css, OrbitSmash.html அனைத்தையும் அதே folder-ல் வைத்திருக்கவும். Windows launcher Edge அல்லது Chrome-ல் game திறக்கும். Browser-ல் நேரடியாக OrbitSmash.html திறந்தும் விளையாடலாம்.
+
+AUTO PLAY
+Home screen-ல் Auto Play தேர்வு செய்தால் ball தானாகச் சரியான நேரத்தில் கீழே செல்லும். தொடர்ந்து தானாக ஆரம்பிக்க H அழுத்தி Auto Play on launch-ஐ இயக்கவும்.
+
+MANUAL
+Mouse left button, touch அல்லது Space அழுத்திப் பிடித்தால் ball கீழே பாயும். கருப்பு plate வருவதற்கு முன் விடவும். Rush வந்தால் கருப்பு plate-ஐயும் உடைக்கலாம். Release செய்தால் ball மீண்டும் bounce ஆகும். மூன்று hearts முடிந்தால் ஒருமுறை 45 coins கொடுத்து revive செய்யலாம். Home செல்ல கீழே வீடு icon அழுத்தவும். Mode மாற்ற pause menu பயன்படுத்தவும்.
+
+REWARDS
+Coins இரண்டு modes-க்கும் பொதுவானவை. Skins-ல் ball தேர்வு செய்து Buy அழுத்தவும். வாங்கிய ball-ஐ மீண்டும் இலவசமாக மாற்றிக்கொள்ளலாம். Tasks பகுதியில் தினசரி இலக்குகளை முடித்ததும் Claim அழுத்தவும். Events மூன்றும் Manual மட்டும். ஒவ்வொரு ஐந்தாவது சாதாரண level-லும் கடைசி Gold Core-ஐ மூன்று முறை உடைத்தால் 35 bonus coins கிடைக்கும்.
+
+LIVE
+Streamer.bot திறந்து சரியான live chat இணைக்கவும். Host அருகே பச்சை புள்ளி தெரிந்தால் game இணைந்துவிட்டது. H மூலம் Host desk திறக்கவும். 1 முதல் 9 வரை அழுத்தி power effects-ஐச் சோதிக்கலாம். C அழுத்தினால் controls மறையும். மீண்டும் C அழுத்தினால் திரும்ப வரும். Music இயக்க M அழுத்தவும். Music பயன்படுத்துவதற்கான உரிமையை live போகும் முன் உறுதி செய்யவும்.
+
+ENGLISH  /  PLAY GUIDE
+Extract everything. Run OrbitSmash.exe or open OrbitSmash.html in Edge or Chrome. This Windows launcher opens a local HTML canvas game. Unity and a web server are not required. Choose Auto Play or Manual on the home screen. Auto and Manual save separate levels and best scores. Switching modes or going home ends the current run and preserves banked coins and cleared levels. A new run starts on the current unlocked tower.
+
+Manual controls
+Hold the left mouse button, touch or Space to dive. Release before dark plates. A 7–10 plate streak earns 15 protected hits. A protected ball still needs a held input in Manual. A dark hit costs one heart. Three hearts per Manual run. A single revive costs 45 coins. P pauses. The pause menu can restart the tower, change mode or return home. Normal speed cycles through 1×, 1.5×, 2× and 0.75×. Auto waits for safe openings.
+
+Progress
+Start with 60 coins. Normal marked pickups give 1 coin and gold plates give 3. An Auto clear gives 6 extra. A Manual clear gives 18 plus 12 if unharmed. Every fifth main tower has a three-hit Gold Core worth 35 extra. Score gains a combo multiplier up to ×12. Shop purchases are cosmetic. Daily tasks are claimed once each day. Goals rotate on a three-day pattern. Event first-win bonuses and task claims refresh at local midnight.
+
+Events
+Gold Sprint — Collect 85 coins in 45 seconds with triple pickups. First win pays 180.
+Last Heart — Break 45 plates on one heart with no revive. First win pays 220.
+Chain Reaction — Reach a 14-hit streak in 50 seconds. Four normal breaks arm 11 protected hits. First win pays 260.
+Events use Manual controls at normal speed. Timed challenges begin on your first dive. No chat powers or revives in events. A repeat victory awards 25. Event records persist.
+
+Host & stream
+H opens the host desk. M toggles the supplied music. Audio starts on. Click Enable sound once if the browser asks. Adjust master sound, effects and music separately. Music comes from the supplied ZIP. Check permission to broadcast it before enabling it on stream.
+C hides the controls. C or the top-right restore area shows them again. OBS Window Capture can capture the ZEROID • Orbit Smash V1 window. Resize to portrait or landscape. Leave the game open behind other applications. Capture audio only once. No OBS WebSocket required.
+
+Streamer.bot
+Start the app on the same PC and monitor a connected YouTube, Twitch or Kick chat. The game uses the existing local server ws://127.0.0.1:8080/ and subscribes to YouTube.Message, Twitch.ChatMessage and Kick.ChatMessage. Green means subscribed, not necessarily live. Orange means waiting. H shows status. The client automatically retries. It supports the current local configuration without password authentication. Do not expose the port publicly. Game actions do not post back to chat.
+Type one command at a time in either main mode. Cooldown is four seconds per viewer. The queue holds 24 powers, with a 65-second expiry. Use 1–9 or the host test buttons for a local demo. You can hide viewer names or stop new chat commands. Powers wait if too few plates remain. In Manual, start with a dive.
+
+1  !fire     🔥  Lower the next streak target by up to two hits for 12 seconds
+2  !ice          Slow rotation for six seconds
+3  !gold         Up to six gold plates
+4  !boom     💥  Remove dark sectors on up to four plates
+5  !fast         Speed boost for six seconds
+6  !slow         Slow motion for six seconds
+7  !rainbow      Double break points for six seconds
+8  !reverse      Reverse tower spin for six seconds
+9  !mega         Oversized ball and double points for six seconds
+Protected hits expire at the end of a tower. Commands also work without the exclamation mark.
+
+Save and source
+Keep this version in the same folder and browser profile. Coins, owned skins, records, levels and tasks use local browser storage. Clearing site data, changing the file path, using another browser or private mode can give you a fresh save. Avoid running two copies in the same profile. No cloud saves or payments.
+The editable game lives in OrbitSmash.html, Play.js and Orbit.css. Source contains the C# launcher and its icon. Optional startup argument --auto opens straight into Auto Play in Edge/Chrome. Source/verify.cjs runs smoke tests using Node from the game folder with node Source/verify.cjs .
+Five profile outlines use the provided FBX meshes from Stack-Ball-3D-Clone-master. Its supplied audio, additional game effects from Stack-Ball-main and Stackball-Runner-master, and the JuneGull font from Stack-Ball-3D-main are retained from V1. Rights to the supplied assets remain with their owners.
